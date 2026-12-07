@@ -11,7 +11,6 @@
     "backend:dev": "backend/.venv/bin/python -m uvicorn app.main:app --reload --port 8001 --app-dir backend",
     "frontend:dev": "npm --prefix frontend run dev",
     "frontend:build": "npm --prefix frontend run build",
-    "test": "PYTHONPATH=backend backend/.venv/bin/pytest backend/tests -q",
-    "preinstall": "node dist/setup.js"
+    "test": "PYTHONPATH=backend backend/.venv/bin/pytest backend/tests -q"
   }
 }
